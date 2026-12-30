@@ -27,9 +27,13 @@ Hey — I'm Binod, a software engineer in India. I build full-stack web apps, vo
 
 #### Stack
 
-`TypeScript` · `Python` · `JavaScript` · `Swift` · `C#`  
-`React` · `Next.js` · `Node.js` · `MongoDB` · `Redis` · `Docker` · `GitHub Actions`  
-`OpenAI` · `Gemini` · `Groq` · `Sarvam AI` · `scikit-learn` · `pandas`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,swift,cs,react,nextjs,tailwind,vite,nodejs,express,fastapi,postgres,supabase,redis,docker,githubactions,vercel,pytorch,sklearn&theme=dark&perline=10" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,swift,cs,react,nextjs,tailwind,vite,nodejs,express,fastapi,postgres,supabase,redis,docker,githubactions,vercel,pytorch,sklearn&theme=light&perline=10" />
+  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,js,py,swift,cs,react,nextjs,tailwind,vite,nodejs,express,fastapi,postgres,supabase,redis,docker,githubactions,vercel,pytorch,sklearn&theme=dark&perline=10" />
+</picture>
+
+<sub>Also heavily used: OpenAI · Gemini · Groq · Sarvam AI · SQLAlchemy · pandas · NumPy · LightGBM · Framer Motion · Zod · Recharts</sub>
 
 ---
 
