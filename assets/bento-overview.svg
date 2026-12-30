@@ -20,8 +20,8 @@
   <!-- Card 3 -->
   <rect x="620" y="18" width="282" height="140" rx="12" fill="#111827" stroke="#1f2937" stroke-width="1"/>
   <text x="638" y="46" fill="#22c55e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1">03 // ENGINEERING VELOCITY</text>
-  <text x="638" y="76" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800">500+ Contributions</text>
-  <text x="638" y="102" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">27+ repositories shipped across AI,</text>
+  <text x="638" y="76" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800">510+ Contributions</text>
+  <text x="638" y="102" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">26+ public repos shipped across AI,</text>
   <text x="638" y="120" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">developer tools &amp; consumer products</text>
   <text x="638" y="142" fill="#4ade80" font-family="ui-monospace, monospace" font-size="11.5">Composable · Scalable · Production</text>
 </svg>
