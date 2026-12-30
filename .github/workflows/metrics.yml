@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - ".github/workflows/metrics.yml"
+      - ".github/scripts/generate_languages_card.py"
 
 permissions:
   contents: write
@@ -18,7 +19,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      # 1. Full-Width 3D Isometric Commit Calendar (Full Year — 500+ contributions!)
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # 1. Full-Width 3D Isometric Commit Calendar via lowlighter/metrics
       - name: Generate 3D Isometric Commit Calendar
         uses: lowlighter/metrics@latest
         with:
@@ -33,7 +37,9 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
-      # 2. Left Column: Overview, Commits, Community & Follow-up Status
+      # 2. Left Column: Overview, Activity & Community via lowlighter/metrics
+      # (Note: add a classic PAT as repository secret METRICS_TOKEN if you also
+      # want lowlighter/metrics' private-repo, achievements & habits plugins.)
       - name: Generate Core Profile Overview Metrics
         uses: lowlighter/metrics@latest
         with:
@@ -42,28 +48,26 @@ jobs:
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: binodbishwakarama-max
           template: classic
-          base: header, activity, community, repositories, metadata
+          base: header, activity, community, metadata
           config_timezone: Asia/Kolkata
-          plugin_lines: yes
-          plugin_followup: yes
-          plugin_followup_sections: repositories
 
-      # 3. Right Column: Languages Breakdown & Live Public Activity Feed (Releases, PRs, Commits)
-      - name: Generate Languages & Recent Activity Metrics
-        uses: lowlighter/metrics@latest
-        with:
-          filename: metrics.languages.svg
-          token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
-          user: binodbishwakarama-max
-          template: classic
-          base: ""
-          config_timezone: Asia/Kolkata
-          plugin_languages: yes
-          plugin_languages_ignored: html, css
-          plugin_languages_details: bytes-size, percentage
-          plugin_languages_limit: 8
-          plugin_activity: yes
-          plugin_activity_limit: 4
-          plugin_activity_days: 14
-          plugin_activity_filter: release, pr, issue, ref
+      # 3. Right Column: Accurate Public Languages & Repositories Card
+      # Uses GraphQL user(login:) so it works cleanly across all 26+ public repos
+      # with zero errors using the default GITHUB_TOKEN.
+      - name: Generate Languages & Public Repositories Card
+        env:
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: binodbishwakarama-max
+          OUTPUT_PATH: metrics.languages.svg
+        run: python3 .github/scripts/generate_languages_card.py
+
+      - name: Commit updated languages card if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
+          git add metrics.languages.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(metrics): update languages & public repos card [skip ci]"
+            git push origin main
+          fi
