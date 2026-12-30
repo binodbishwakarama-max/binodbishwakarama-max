@@ -1,47 +1,101 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="120" class="">
-    <defs>
-        <style/>
-    </defs>
-    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;color:#777}h2,h3{margin:8px 0 2px;padding:0;color:#0366d6;font-weight:400}h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3,svg{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.field.error{color:#cb2431}.field.error svg{fill:#cb2431}.row{display:flex;flex-wrap:wrap}.row section{flex:1 1 0}.column{display:flex;flex-direction:column;align-items:center}#metrics-end,.fill-width{width:100%}.activity{margin-bottom:12px}.activity .field{width:100%;overflow:hidden;text-overflow:ellipsis;max-width:450px;white-space:nowrap;margin-bottom:0}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
-    <style/>
-    <foreignObject x="0" y="0" width="100%" height="100%">
-        <div xmlns="http://www.w3.org/1999/xhtml" xmlns:xlink="http://www.w3.org/1999/xlink" class="items-wrapper">
-            <section>
-                <h2 class="field">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                        <path fill-rule="evenodd" d="M1.5 2.75a.25.25 0 01.25-.25h12.5a.25.25 0 01.25.25v8.5a.25.25 0 01-.25.25h-6.5a.75.75 0 00-.53.22L4.5 14.44v-2.19a.75.75 0 00-.75-.75h-2a.25.25 0 01-.25-.25v-8.5zM1.75 1A1.75 1.75 0 000 2.75v8.5C0 12.216.784 13 1.75 13H3v1.543a1.457 1.457 0 002.487 1.03L8.061 13h6.189A1.75 1.75 0 0016 11.25v-8.5A1.75 1.75 0 0014.25 1H1.75zm5.03 3.47a.75.75 0 010 1.06L5.31 7l1.47 1.47a.75.75 0 01-1.06 1.06l-2-2a.75.75 0 010-1.06l2-2a.75.75 0 011.06 0zm2.44 0a.75.75 0 000 1.06L10.69 7 9.22 8.47a.75.75 0 001.06 1.06l2-2a.75.75 0 000-1.06l-2-2a.75.75 0 00-1.06 0z"/>
-                    </svg>
-                    0 Languages
-                </h2>
-            </section>
-            <section class="column">
-                <h3 class="field">Most used languages</h3>
-                <div class="row fill-width">
-                    <section>
-                    </section>
-                    <section>
-                    </section>
-                </div>
-            </section>
-            <section>
-                <h2 class="field">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                        <path fill-rule="evenodd" d="M0 8a8 8 0 1116 0v5.25a.75.75 0 01-1.5 0V8a6.5 6.5 0 10-13 0v5.25a.75.75 0 01-1.5 0V8zm5.5 4.25a.75.75 0 01.75-.75h3.5a.75.75 0 010 1.5h-3.5a.75.75 0 01-.75-.75zM3 6.75C3 5.784 3.784 5 4.75 5h6.5c.966 0 1.75.784 1.75 1.75v1.5A1.75 1.75 0 0111.25 10h-6.5A1.75 1.75 0 013 8.25v-1.5zm1.47-.53a.75.75 0 011.06 0l.97.97.97-.97a.75.75 0 011.06 0l.97.97.97-.97a.75.75 0 111.06 1.06l-1.5 1.5a.75.75 0 01-1.06 0L8 7.81l-.97.97a.75.75 0 01-1.06 0l-1.5-1.5a.75.75 0 010-1.06z"/>
-                    </svg>
-                    Recent activity
-                </h2>
-                <div class="row">
-                    <section>
-                        <div class="field error">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                <path fill-rule="evenodd" d="M2.343 13.657A8 8 0 1113.657 2.343 8 8 0 012.343 13.657zM6.03 4.97a.75.75 0 00-1.06 1.06L6.94 8 4.97 9.97a.75.75 0 101.06 1.06L8 9.06l1.97 1.97a.75.75 0 101.06-1.06L9.06 8l1.97-1.97a.75.75 0 10-1.06-1.06L8 6.94 6.03 4.97z"/>
-                            </svg>
-                            Unexpected error
-                        </div>
-                    </section>
-                </div>
-            </section>
-        </div>
-        <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
-    </foreignObject>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="408" viewBox="0 0 480 408">
+  <defs>
+    <clipPath id="barClip">
+      <rect x="18" y="60" width="444" height="10" rx="5" ry="5"/>
+    </clipPath>
+  </defs>
+  <style>
+    svg {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      color: #777;
+    }
+    .heading {
+      font-size: 16px;
+      font-weight: 400;
+      fill: #0366d6;
+    }
+    .sub {
+      font-size: 13px;
+      font-weight: 600;
+      fill: #0366d6;
+    }
+    .label {
+      font-size: 12.5px;
+      font-weight: 600;
+      fill: #777;
+    }
+    .repo-name {
+      font-size: 12.5px;
+      font-weight: 600;
+      fill: #777;
+    }
+    .stat {
+      font-size: 12.5px;
+      fill: #777;
+    }
+    .meta {
+      font-size: 11px;
+      fill: #8b949e;
+    }
+    .icon {
+      fill: #959da5;
+    }
+    .bar-bg {
+      fill: rgba(125, 133, 144, 0.2);
+    }
+    .divider {
+      stroke: rgba(125, 133, 144, 0.22);
+      stroke-width: 1;
+    }
+    .footer {
+      font-size: 10px;
+      font-style: italic;
+      fill: #666;
+    }
+    @media (prefers-color-scheme: dark) {
+      .heading, .sub { fill: #58a6ff; }
+      .label, .repo-name, .stat { fill: #c9d1d9; }
+      .meta { fill: #8b949e; }
+      .footer { fill: #8b949e; }
+    }
+  </style>
+
+  <!-- Languages Heading -->
+  <g transform="translate(18, 14)">
+    <path class="icon" fill-rule="evenodd" d="M1.5 2.75a.25.25 0 01.25-.25h12.5a.25.25 0 01.25.25v8.5a.25.25 0 01-.25.25h-6.5a.75.75 0 00-.53.22L4.5 14.44v-2.19a.75.75 0 00-.75-.75h-2a.25.25 0 01-.25-.25v-8.5zM1.75 1A1.75 1.75 0 000 2.75v8.5C0 12.216.784 13 1.75 13H3v1.543a1.457 1.457 0 002.487 1.03L8.061 13h6.189A1.75 1.75 0 0016 11.25v-8.5A1.75 1.75 0 0014.25 1H1.75zm5.03 3.47a.75.75 0 010 1.06L5.31 7l1.47 1.47a.75.75 0 01-1.06 1.06l-2-2a.75.75 0 010-1.06l2-2a.75.75 0 011.06 0zm2.44 0a.75.75 0 000 1.06L10.69 7 9.22 8.47a.75.75 0 001.06 1.06l2-2a.75.75 0 000-1.06l-2-2a.75.75 0 00-1.06 0z"/>
+    <text x="24" y="13" class="heading">14 Languages (9.26 MB code)</text>
+  </g>
+  <text x="18" y="49" class="meta">Most used languages across 26 public repositories (excl. HTML, CSS, Notebooks)</text>
+
+  <!-- Proportional Language Bar -->
+  <rect x="18" y="60" width="444" height="10" rx="5" ry="5" class="bar-bg"/>
+  <g clip-path="url(#barClip)">
+    <rect x="18.00" y="60" width="159.70" height="10" fill="#f1e05a"><title>JavaScript: 35.90%</title></rect><rect x="177.70" y="60" width="144.64" height="10" fill="#3178c6"><title>TypeScript: 32.51%</title></rect><rect x="322.34" y="60" width="124.06" height="10" fill="#3572A5"><title>Python: 27.89%</title></rect><rect x="446.40" y="60" width="8.44" height="10" fill="#F05138"><title>Swift: 1.90%</title></rect><rect x="454.84" y="60" width="3.27" height="10" fill="#7355dd"><title>C#: 0.74%</title></rect><rect x="458.11" y="60" width="2.99" height="10" fill="#336790"><title>PLpgSQL: 0.67%</title></rect><rect x="461.10" y="60" width="0.51" height="10" fill="#384d54"><title>Dockerfile: 0.11%</title></rect><rect x="461.61" y="60" width="0.39" height="10" fill="#C1F12E"><title>Batchfile: 0.09%</title></rect>
+  </g>
+
+  <!-- 2-Column Legend -->
+  <g transform="translate(22,90)"><circle cx="5" cy="4" r="5" fill="#f1e05a"/><text x="16" y="8" class="label">JavaScript</text><text x="206" y="8" text-anchor="end" class="meta">35.9% · 3.32 MB</text></g><g transform="translate(248,90)"><circle cx="5" cy="4" r="5" fill="#3178c6"/><text x="16" y="8" class="label">TypeScript</text><text x="206" y="8" text-anchor="end" class="meta">32.5% · 3.01 MB</text></g><g transform="translate(22,116)"><circle cx="5" cy="4" r="5" fill="#3572A5"/><text x="16" y="8" class="label">Python</text><text x="206" y="8" text-anchor="end" class="meta">27.9% · 2.58 MB</text></g><g transform="translate(248,116)"><circle cx="5" cy="4" r="5" fill="#F05138"/><text x="16" y="8" class="label">Swift</text><text x="206" y="8" text-anchor="end" class="meta">1.9% · 175.6 kB</text></g><g transform="translate(22,142)"><circle cx="5" cy="4" r="5" fill="#7355dd"/><text x="16" y="8" class="label">C#</text><text x="206" y="8" text-anchor="end" class="meta">0.7% · 68.1 kB</text></g><g transform="translate(248,142)"><circle cx="5" cy="4" r="5" fill="#336790"/><text x="16" y="8" class="label">PLpgSQL</text><text x="206" y="8" text-anchor="end" class="meta">0.7% · 62.3 kB</text></g><g transform="translate(22,168)"><circle cx="5" cy="4" r="5" fill="#384d54"/><text x="16" y="8" class="label">Dockerfile</text><text x="206" y="8" text-anchor="end" class="meta">0.1% · 10.6 kB</text></g><g transform="translate(248,168)"><circle cx="5" cy="4" r="5" fill="#C1F12E"/><text x="16" y="8" class="label">Batchfile</text><text x="206" y="8" text-anchor="end" class="meta">0.1% · 8.1 kB</text></g>
+
+  <line x1="18" y1="202" x2="462" y2="202" class="divider"/>
+
+  <!-- Public Repositories Summary -->
+  <g transform="translate(18, 212)">
+    <path class="icon" fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/>
+    <text x="24" y="13" class="heading">26 Public Repositories</text>
+  </g>
+
+  <g transform="translate(22, 242)">
+    <text x="0" y="0" class="stat">★ 5 Stars</text>
+    <text x="108" y="0" class="stat">⑂ 1 Forks</text>
+    <text x="208" y="0" class="stat">◈ 3 Releases</text>
+    <text x="322" y="0" class="stat">⎇ 2 Merged PRs</text>
+  </g>
+  <g transform="translate(22, 262)">
+    <text x="0" y="0" class="meta">511 contributions this year · 120.7 MB total public disk usage</text>
+  </g>
+
+  <text x="22" y="286" class="sub">Highlighted Repositories</text>
+  <g transform="translate(22,298)"><circle cx="5" cy="4" r="4" fill="#3178c6"/><text x="15" y="8" class="repo-name">Aihealth</text><text x="434" y="8" text-anchor="end" class="meta">TypeScript · ★ 2</text></g><g transform="translate(22,322)"><circle cx="5" cy="4" r="4" fill="#3178c6"/><text x="15" y="8" class="repo-name">aiautomation</text><text x="434" y="8" text-anchor="end" class="meta">TypeScript · ★ 1</text></g><g transform="translate(22,346)"><circle cx="5" cy="4" r="4" fill="#3178c6"/><text x="15" y="8" class="repo-name">smartnews</text><text x="434" y="8" text-anchor="end" class="meta">TypeScript · ★ 1</text></g>
+
+  <text x="462" y="392" text-anchor="end" class="footer">Last updated 30 Dec 2026, 10:10 UTC via GitHub GraphQL</text>
 </svg>
