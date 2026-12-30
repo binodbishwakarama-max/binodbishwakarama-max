@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 176" width="100%" height="176">
+  <rect width="920" height="176" rx="16" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Card 1 -->
+  <rect x="18" y="18" width="282" height="140" rx="12" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+  <text x="36" y="46" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1">01 // APPLIED AI &amp; AGENTS</text>
+  <text x="36" y="74" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">LLM, Voice &amp; NLP Pipelines</text>
+  <text x="36" y="100" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Multi-engine voice companions, RAG,</text>
+  <text x="36" y="118" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">leak-free ML &amp; structured inference</text>
+  <text x="36" y="142" fill="#60a5fa" font-family="ui-monospace, monospace" font-size="11.5">OpenAI · Gemini · Groq · Sarvam AI</text>
+
+  <!-- Card 2 -->
+  <rect x="319" y="18" width="282" height="140" rx="12" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+  <text x="337" y="46" fill="#a855f7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1">02 // FULL-STACK &amp; NATIVE</text>
+  <text x="337" y="74" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">Web, macOS &amp; Windows</text>
+  <text x="337" y="100" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Offline-first PWAs, real-time APIs,</text>
+  <text x="337" y="118" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">&amp; 60fps native desktop engines</text>
+  <text x="337" y="142" fill="#c084fc" font-family="ui-monospace, monospace" font-size="11.5">Next.js · Node · Swift · C# · Docker</text>
+
+  <!-- Card 3 -->
+  <rect x="620" y="18" width="282" height="140" rx="12" fill="#111827" stroke="#1f2937" stroke-width="1"/>
+  <text x="638" y="46" fill="#22c55e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1">03 // ENGINEERING VELOCITY</text>
+  <text x="638" y="76" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800">500+ Contributions</text>
+  <text x="638" y="102" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">27+ repositories shipped across AI,</text>
+  <text x="638" y="120" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">developer tools &amp; consumer products</text>
+  <text x="638" y="142" fill="#4ade80" font-family="ui-monospace, monospace" font-size="11.5">Composable · Scalable · Production</text>
+</svg>
