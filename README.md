@@ -27,11 +27,30 @@ Hey — I'm Binod, a software engineer in India. I build full-stack web apps, vo
 
 #### Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,swift,cs,react,nextjs,tailwind,vite,nodejs,express,fastapi,postgres,supabase,redis,docker,githubactions,vercel,pytorch,sklearn&theme=dark&perline=10" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,py,swift,cs,react,nextjs,tailwind,vite,nodejs,express,fastapi,postgres,supabase,redis,docker,githubactions,vercel,pytorch,sklearn&theme=light&perline=10" />
-  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,js,py,swift,cs,react,nextjs,tailwind,vite,nodejs,express,fastapi,postgres,supabase,redis,docker,githubactions,vercel,pytorch,sklearn&theme=dark&perline=10" />
-</picture>
+<p>
+  <img src="./icons/ts.svg" width="42" height="42" alt="TypeScript" title="TypeScript (13 repos)" />
+  <img src="./icons/js.svg" width="42" height="42" alt="JavaScript" title="JavaScript (35.9% code)" />
+  <img src="./icons/py.svg" width="42" height="42" alt="Python" title="Python (27.9% code)" />
+  <img src="./icons/swift.svg" width="42" height="42" alt="Swift" title="Swift (HeroBuddy macOS)" />
+  <img src="./icons/cs.svg" width="42" height="42" alt="C#" title="C# .NET (HeroBuddy Windows)" />
+  <img src="./icons/react.svg" width="42" height="42" alt="React" title="React (14 repos)" />
+  <img src="./icons/nextjs.svg" width="42" height="42" alt="Next.js" title="Next.js (7 repos)" />
+  <img src="./icons/tailwind.svg" width="42" height="42" alt="Tailwind CSS" title="Tailwind CSS (11 repos)" />
+  <img src="./icons/vite.svg" width="42" height="42" alt="Vite" title="Vite (6 repos)" />
+  <img src="./icons/nodejs.svg" width="42" height="42" alt="Node.js" title="Node.js" />
+</p>
+<p>
+  <img src="./icons/express.svg" width="42" height="42" alt="Express" title="Express (3 repos)" />
+  <img src="./icons/fastapi.svg" width="42" height="42" alt="FastAPI" title="FastAPI (5 repos)" />
+  <img src="./icons/postgres.svg" width="42" height="42" alt="PostgreSQL" title="PostgreSQL / PLpgSQL" />
+  <img src="./icons/supabase.svg" width="42" height="42" alt="Supabase" title="Supabase (4 repos)" />
+  <img src="./icons/redis.svg" width="42" height="42" alt="Redis" title="Redis (2 repos)" />
+  <img src="./icons/docker.svg" width="42" height="42" alt="Docker" title="Docker (6 repos)" />
+  <img src="./icons/githubactions.svg" width="42" height="42" alt="GitHub Actions" title="GitHub Actions (9 repos)" />
+  <img src="./icons/vercel.svg" width="42" height="42" alt="Vercel" title="Vercel (4+ repos)" />
+  <img src="./icons/pytorch.svg" width="42" height="42" alt="PyTorch" title="PyTorch (codeagent)" />
+  <img src="./icons/sklearn.svg" width="42" height="42" alt="scikit-learn" title="scikit-learn (2 repos)" />
+</p>
 
 <sub>Also heavily used: OpenAI · Gemini · Groq · Sarvam AI · SQLAlchemy · pandas · NumPy · LightGBM · Framer Motion · Zod · Recharts</sub>
 
