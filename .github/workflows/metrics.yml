@@ -53,6 +53,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       # 3. Right Column: Accurate Public Languages & Repositories Card
       # Uses GraphQL user(login:) so it works cleanly across all 26+ public repos
@@ -71,5 +73,6 @@ jobs:
           git add metrics.languages.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore(metrics): update languages & public repos card [skip ci]"
+            git pull --rebase origin main
             git push origin main
           fi
