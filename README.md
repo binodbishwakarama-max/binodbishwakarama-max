@@ -25,6 +25,14 @@ Hey — I'm Binod, a software engineer in India. I build full-stack web apps, vo
 
 ---
 
+#### Open Source
+
+- **[neuml/txtai](https://github.com/neuml/txtai/pull/2148)** *(Merged)* — Updated Chonkie chunker test `chunk_size` for 2.0 compatibility.
+- **[BerriAI/litellm](https://github.com/BerriAI/litellm/pull/62548)** *(Open, Draft)* — Aligned Messages-to-Chat strict JSON schema handling with the Responses bridge (`#62539`).
+- **[TheVicky1/Safai_OS](https://github.com/TheVicky1/Safai_OS/pull/207)** *(Open)* — Added tests for `SupabaseAuthGateway` 503 config and 401 auth errors.
+
+---
+
 #### Stack
 
 <p>
